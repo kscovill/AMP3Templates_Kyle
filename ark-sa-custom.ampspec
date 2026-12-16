@@ -253,20 +253,18 @@
       "Placeholder": "Svartalfheim_WP"
     },
     {
-      "FieldName": "mods",
-      "ParamFieldName": "mods",
-      "DefaultValue": "",
-      "Category": "category.ark-sa:stadia_controller",
-      "Subcategory": "category.server:dns:1",
-      "DisplayName": "setting.mods.name",
-      "Description": "setting.mods.desc",
-      "Keywords": "auto,managed,mods",
-      "InputType": "checkbox",
-      "EnumValues": {
-        "False": "",
-        "True": "-mods=test "
-      }
-    },
+  "FieldName": "mods",
+  "ParamFieldName": "mods",
+  "DefaultValue": "False",
+  "Category": "category.ark-sa:stadia_controller",
+  "Subcategory": "category.server:dns:1",
+  "DisplayName": "setting.mods.name",
+  "Description": "setting.mods.desc",
+  "Keywords": "auto,managed,mods",
+  "InputType": "checkbox",
+  "IsFlagArgument": true,
+  "FlagValue": "-mods={{modslist}} "
+},
     {
       "FieldName": "modslist",
       "ParamFieldName": "modslist",
