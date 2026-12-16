@@ -238,6 +238,7 @@
         "Valguero_WP": "setting.Map.value.Valguero_WP",
         "LostColony_WP": "setting.Map.value.LostColony_WP",
         "Genesis_WP": "setting.Map.value.Genesis_WP",
+        "Dragontopia_WP": "setting.Map.value.Dragontopia_WP",
         "{{CustomMap}}": "setting.Map.value._CustomMap_"
       }
     },
