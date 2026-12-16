@@ -1,6 +1,6 @@
 {
-  "Id": "5907149c-7f33-4ad9-8c02-6c1b1a93ca7c",
-  "TemplateSlug": "ark-sa-custom",
+  "Id": "218120ac-08ee-466e-9f60-5ba605436e11",
+  "TemplateSlug": "ark-sa",
   "Lifecycle": {
     "RootDir": "./ark-sa/",
     "BaseDirectory": "./ark-sa/2430930/",
@@ -41,9 +41,7 @@
     "EndpointURIFormat": "{0}",
     "SpecificDockerImage": "cubecoders/ampbase:debian",
     "ExtraSetupStepsURI": "https://discourse.cubecoders.com/docs?topic=6738?utm_source=ampcreate\u0026utm_content=arksa",
-    "ExtraContainerPackages": [
-      "pciutils"
-    ],
+    "ExtraContainerPackages": ["pciutils"],
     "ConfigVersion": "16",
     "MinAMPVersion": "2.5.0.4"
   },
@@ -257,7 +255,7 @@
     {
       "FieldName": "mods",
       "ParamFieldName": "mods",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.mods.name",
@@ -266,7 +264,7 @@
       "InputType": "checkbox",
       "EnumValues": {
         "False": "",
-        "True": "-mods={{modslist}} "
+        "True": "-mods=test "
       }
     },
     {
@@ -284,7 +282,7 @@
     {
       "FieldName": "passivemods",
       "ParamFieldName": "passivemods",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.passivemods.name",
@@ -311,7 +309,7 @@
     {
       "FieldName": "pconlymods",
       "ParamFieldName": "pconlymods",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.pconlymods.name",
@@ -366,7 +364,7 @@
     {
       "FieldName": "exclusivejoin",
       "ParamFieldName": "exclusivejoin",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.exclusivejoin.name",
@@ -419,7 +417,7 @@
     {
       "FieldName": "BattlEye",
       "ParamFieldName": "BattlEye",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.BattlEye.name",
@@ -474,7 +472,7 @@
     {
       "FieldName": "EnableIdlePlayerKick",
       "ParamFieldName": "EnableIdlePlayerKick",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.EnableIdlePlayerKick.name",
@@ -518,7 +516,7 @@
     {
       "FieldName": "NoHangDetection",
       "ParamFieldName": "NoHangDetection",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.NoHangDetection.name",
@@ -533,7 +531,7 @@
     {
       "FieldName": "NoTransferFromFiltering",
       "ParamFieldName": "NoTransferFromFiltering",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.NoTransferFromFiltering.name",
@@ -611,7 +609,7 @@
     {
       "FieldName": "NoGameAnalytics",
       "ParamFieldName": "NoGameAnalytics",
-      "DefaultValue": "True",
+      "DefaultValue": "-NoGameAnalytics ",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.NoGameAnalytics.name",
@@ -708,7 +706,7 @@
     {
       "FieldName": "OverrideOfficialDifficulty",
       "ParamFieldName": "OverrideOfficialDifficulty",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.gameplay:joystick:2",
       "DisplayName": "setting.OverrideOfficialDifficulty.name",
@@ -1095,7 +1093,7 @@
     {
       "FieldName": "AllowSpeedLeveling",
       "ParamFieldName": "AllowSpeedLeveling",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.gameplay:joystick:2",
       "DisplayName": "setting.AllowSpeedLeveling.name",
@@ -1110,7 +1108,7 @@
     {
       "FieldName": "ForceAllowCaveFlyers",
       "ParamFieldName": "ForceAllowCaveFlyers",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.gameplay:joystick:2",
       "DisplayName": "setting.ForceAllowCaveFlyers.name",
@@ -1125,7 +1123,7 @@
     {
       "FieldName": "nodinos",
       "ParamFieldName": "nodinos",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.gameplay:joystick:2",
       "DisplayName": "setting.nodinos.name",
@@ -1140,7 +1138,7 @@
     {
       "FieldName": "ForceRespawnDinos",
       "ParamFieldName": "ForceRespawnDinos",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.gameplay:joystick:2",
       "DisplayName": "setting.ForceRespawnDinos.name",
@@ -1155,7 +1153,7 @@
     {
       "FieldName": "DisableRailgunPVP",
       "ParamFieldName": "DisableRailgunPVP",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.gameplay:joystick:2",
       "DisplayName": "setting.DisableRailgunPVP.name",
@@ -1888,7 +1886,7 @@
     {
       "FieldName": "UseStructureStasisGrid",
       "ParamFieldName": "UseStructureStasisGrid",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.structures:home:4",
       "DisplayName": "setting.UseStructureStasisGrid.name",
@@ -2019,7 +2017,7 @@
     {
       "FieldName": "EnableCluster",
       "ParamFieldName": "EnableCluster",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.clusters:share:5",
       "DisplayName": "setting.EnableCluster.name",
@@ -2161,7 +2159,7 @@
     {
       "FieldName": "usestore",
       "ParamFieldName": "usestore",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.clusters:share:5",
       "DisplayName": "setting.usestore.name",
@@ -2176,7 +2174,7 @@
     {
       "FieldName": "converttostore",
       "ParamFieldName": "converttostore",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.clusters:share:5",
       "DisplayName": "setting.converttostore.name",
@@ -2191,7 +2189,7 @@
     {
       "FieldName": "BackupTransferPlayerDatas",
       "ParamFieldName": "BackupTransferPlayerDatas",
-      "DefaultValue": "False",
+      "DefaultValue": "",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.clusters:share:5",
       "DisplayName": "setting.BackupTransferPlayerDatas.name",
@@ -2273,7 +2271,7 @@
   ],
   "Locale": {
     "en": {
-      "meta.name": "ARK: Survival Ascended (Custom)",
+      "meta.name": "ARK: Survival Ascended",
       "meta.description": "ARK: Survival Ascended Dedicated Server with Server API option",
       "setting.SessionName.name": "Server Name",
       "setting.SessionName.desc": "Set the name of the server as it appears publicly",
