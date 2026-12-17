@@ -19,7 +19,7 @@
   },
   "Management": {
     "AdminMethod": "SourceRCON",
-    "UseRandomAdminPassword": false,
+    "UseRandomAdminPassword": true,
     "PersistRandomPassword": true,
     "RCONConnectDelaySeconds": 15,
     "RCONHeartbeatMinutes": 0.09,
@@ -341,14 +341,14 @@
       }
     },
     {
-      "FieldName": "RemoteAdminPassword",
-      "ParamFieldName": "RemoteAdminPassword",
+      "FieldName": "RCONPassword",
+      "ParamFieldName": "RCONPassword",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
-      "DisplayName": "setting.RemoteAdminPassword.name",
-      "Description": "setting.RemoteAdminPassword.desc",
+      "DisplayName": "setting.RCONPassword.name",
+      "Description": "setting.RCONPassword.desc",
       "Keywords": "rcon,password,serveradminpassword",
-      "InputType": "Password"
+      "InputType": "hidden"
     },
     {
       "FieldName": "ServerPassword",
@@ -2315,8 +2315,8 @@
       "setting.Colors.value.-OlympicColors_": "Olympic Colors",
       "setting.Colors.value.-PrideColors_": "Pride Colors",
       "setting.Colors.value.-ServerUseEventColors_": "Current Event Colors",
-      "setting.RemoteAdminPassword.name": "RCON/Server Admin Password",
-      "setting.RemoteAdminPassword.desc": "See the Security and Privacy menu for configurable options for the server\u0027s RCON password. The RCON password is also used in the in-game console for players to access administrator commands (unless they are whitelisted)",
+      "setting.RCONPassword.name": "RCON/Server Admin Password",
+      "setting.RCONPassword.desc": "See the Security and Privacy menu for configurable options for the server\u0027s RCON password. The RCON password is also used in the in-game console for players to access administrator commands (unless they are whitelisted)",
       "setting.ServerPassword.name": "Server Password",
       "setting.ServerPassword.desc": "Sets the password for players to join the server",
       "setting.exclusivejoin.name": "Enable Player Whitelist",
