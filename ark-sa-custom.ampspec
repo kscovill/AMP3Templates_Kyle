@@ -341,12 +341,12 @@
       }
     },
     {
-      "FieldName": "RCONPassword",
-      "ParamFieldName": "RCONPassword",
+      "FieldName": "ServerAdminPassword",
+      "ParamFieldName": "ServerAdminPassword",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
-      "DisplayName": "setting.RCONPassword.name",
-      "Description": "setting.RCONPassword.desc",
+      "DisplayName": "setting.ServerAdminPassword.name",
+      "Description": "setting.ServerAdminPassword.desc",
       "Keywords": "rcon,password,serveradminpassword",
       "InputType": "Password"
     },
@@ -2315,8 +2315,8 @@
       "setting.Colors.value.-OlympicColors_": "Olympic Colors",
       "setting.Colors.value.-PrideColors_": "Pride Colors",
       "setting.Colors.value.-ServerUseEventColors_": "Current Event Colors",
-      "setting.RCONPassword.name": "RCON/Server Admin Password",
-      "setting.RCONPassword.desc": "See the Security and Privacy menu for configurable options for the server\u0027s RCON password. The RCON password is also used in the in-game console for players to access administrator commands (unless they are whitelisted)",
+      "setting.ServerAdminPassword.name": "RCON/Server Admin Password",
+      "setting.ServerAdminPassword.desc": "See the Security and Privacy menu for configurable options for the server\u0027s RCON password. The RCON password is also used in the in-game console for players to access administrator commands (unless they are whitelisted)",
       "setting.ServerPassword.name": "Server Password",
       "setting.ServerPassword.desc": "Sets the password for players to join the server",
       "setting.exclusivejoin.name": "Enable Player Whitelist",
