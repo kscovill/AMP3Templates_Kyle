@@ -13,7 +13,7 @@
     "CommandLineParameterDelimiter": "?",
     "ApplicationReadyMode": "RCONConnected",
     "MonitorChildProcessName": "^.*{{$WineBaseDir}}ShooterGame\\\\Binaries\\\\Win64\\\\{{ServerExecutable}}\\.exe.*Port={{$GamePort}}.*$",
-    "ExitTimeout": 15,
+    "ExitTimeout": 120,
     "ExitString": "DoExit",
     "ExitFile": "app_exit.lck"
   },
@@ -304,7 +304,7 @@
       "Description": "setting.passivemodslist.desc",
       "Keywords": "passive,passivemods,mods,list",
       "InputType": "text",
-      "Placeholder": {$RemoteAdminPassword}
+      "Placeholder": "927090"
     },
     {
       "FieldName": "pconlymods",
