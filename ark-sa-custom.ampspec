@@ -13,13 +13,13 @@
     "CommandLineParameterDelimiter": "?",
     "ApplicationReadyMode": "RCONConnected",
     "MonitorChildProcessName": "^.*{{$WineBaseDir}}ShooterGame\\\\Binaries\\\\Win64\\\\{{ServerExecutable}}\\.exe.*Port={{$GamePort}}.*$",
-    "ExitTimeout": 15,
+    "ExitTimeout": 120,
     "ExitString": "DoExit",
     "ExitFile": "app_exit.lck"
   },
   "Management": {
     "AdminMethod": "SourceRCON",
-    "UseRandomAdminPassword": true,
+    "UseRandomAdminPassword": false,
     "PersistRandomPassword": true,
     "RCONConnectDelaySeconds": 15,
     "RCONHeartbeatMinutes": 0.09,
@@ -42,7 +42,7 @@
     "SpecificDockerImage": "cubecoders/ampbase:debian",
     "ExtraSetupStepsURI": "https://discourse.cubecoders.com/docs?topic=6738?utm_source=ampcreate\u0026utm_content=arksa",
     "ExtraContainerPackages": ["pciutils"],
-    "ConfigVersion": "16",
+    "ConfigVersion": "17",
     "MinAMPVersion": "2.5.0.4"
   },
   "Console": {
@@ -253,18 +253,20 @@
       "Placeholder": "Svartalfheim_WP"
     },
     {
-  "FieldName": "mods",
-  "ParamFieldName": "mods",
-  "DefaultValue": "False",
-  "Category": "category.ark-sa:stadia_controller",
-  "Subcategory": "category.server:dns:1",
-  "DisplayName": "setting.mods.name",
-  "Description": "setting.mods.desc",
-  "Keywords": "auto,managed,mods",
-  "InputType": "checkbox",
-  "IsFlagArgument": true,
-  "FlagValue": "-mods={{modslist}} "
-},
+      "FieldName": "mods",
+      "ParamFieldName": "mods",
+      "DefaultValue": "",
+      "Category": "category.ark-sa:stadia_controller",
+      "Subcategory": "category.server:dns:1",
+      "DisplayName": "setting.mods.name",
+      "Description": "setting.mods.desc",
+      "Keywords": "auto,managed,mods",
+      "InputType": "checkbox",
+      "EnumValues": {
+        "False": "",
+        "True": "-mods={{modslist}} "
+      }
+    },
     {
       "FieldName": "modslist",
       "ParamFieldName": "modslist",
