@@ -13,7 +13,7 @@
     "CommandLineParameterDelimiter": "?",
     "ApplicationReadyMode": "RCONConnected",
     "MonitorChildProcessName": "^.*{{$WineBaseDir}}ShooterGame\\\\Binaries\\\\Win64\\\\{{ServerExecutable}}\\.exe.*Port={{$GamePort}}.*$",
-    "ExitTimeout": 120,
+    "ExitTimeout": 15,
     "ExitString": "DoExit",
     "ExitFile": "app_exit.lck"
   },
@@ -341,8 +341,8 @@
       }
     },
     {
-      "FieldName": "RCONPassword",
-      "ParamFieldName": "RemoteAdminPassword",
+      "FieldName": "RemoteAdminPassword",
+      "ParamFieldName": "RCONPassword",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.RCONPassword.name",
