@@ -348,7 +348,7 @@
       "DisplayName": "setting.RCONPassword.name",
       "Description": "setting.RCONPassword.desc",
       "Keywords": "rcon,password,serveradminpassword",
-      "InputType": "hidden"
+      "InputType": "Password"
     },
     {
       "FieldName": "ServerPassword",
