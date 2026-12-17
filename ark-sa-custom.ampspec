@@ -342,7 +342,7 @@
     },
     {
       "FieldName": "ServerAdminPassword",
-      "ParamFieldName": "RemoteAdminPassword",
+      "ParamFieldName": "$RemoteAdminPassword",
       "Category": "category.ark-sa:stadia_controller",
       "Subcategory": "category.server:dns:1",
       "DisplayName": "setting.ServerAdminPassword.name",
