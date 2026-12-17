@@ -304,7 +304,7 @@
       "Description": "setting.passivemodslist.desc",
       "Keywords": "passive,passivemods,mods,list",
       "InputType": "text",
-      "Placeholder": "927090"
+      "Placeholder": {$RemoteAdminPassword}
     },
     {
       "FieldName": "pconlymods",
@@ -348,7 +348,7 @@
       "DisplayName": "setting.RemoteAdminPassword.name",
       "Description": "setting.RemoteAdminPassword.desc",
       "Keywords": "rcon,password,serveradminpassword",
-      "InputType": "text"
+      "InputType": "Password"
     },
     {
       "FieldName": "ServerPassword",
