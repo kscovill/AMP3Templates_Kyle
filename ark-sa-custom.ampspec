@@ -1,8 +1,8 @@
 {
-  "Id": "218120ac-08ee-466e-9f60-5ba605436e11",
-  "TemplateSlug": "ark-sa",
+  "Id": "bcfe34ff-5c04-47ee-8714-c553b8b52bec",
+  "TemplateSlug": "ark-sa-custom",
   "Lifecycle": {
-    "RootDir": "./ark-sa/",
+    "RootDir": "./ark-sa-custom/",
     "BaseDirectory": "./ark-sa/2430930/",
     "ExecutableWin": "2430930\\ShooterGame\\Binaries\\Win64\\{{ServerExecutable}}.exe",
     "ExecutableLinux": ".proton/proton",
@@ -2271,7 +2271,7 @@
   ],
   "Locale": {
     "en": {
-      "meta.name": "ARK: Survival Ascended",
+      "meta.name": "ARK: Survival Ascended (Custom)",
       "meta.description": "ARK: Survival Ascended Dedicated Server with Server API option",
       "setting.SessionName.name": "Server Name",
       "setting.SessionName.desc": "Set the name of the server as it appears publicly",
